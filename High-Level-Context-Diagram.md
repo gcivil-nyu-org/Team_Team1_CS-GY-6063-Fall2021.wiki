@@ -1,1 +1,1 @@
-![Context Diagram]([[https://github.com/gcivil-nyu-org/Team_Team1_CS-GY-6063-Fall2021/image/context_digram.png|alt=context_diagram]])
+[[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
