@@ -1,3 +1,3 @@
 # High-Level Context Diagram
-![My Unicorn](https://drive.google.com/drive/u/2/my-drive).
+![My Unicorn](https://github.com/MengZhou11/Python-Django-VMentalHealth/blob/main/Context%20Diagram.jpg).
 
