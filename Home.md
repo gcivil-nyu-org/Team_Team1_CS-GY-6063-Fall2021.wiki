@@ -24,3 +24,39 @@ Patients can search Provider’s available time and specialties by using filters
 * As a patient, I want to be able to browse providers’ profiles.
 * As a patient, I want to be able to make an appointment with a provider.
 
+## Post Comment Like in Forum - Patient & Provider
+
+Patients can ask questions, give comments/likes on the other patient’s questions.
+* As a patient, I want to ask questions regarding mental health.
+* As a patient, I want to browse the other questions, give comments/likes to the answers in the forum.
+
+Providers can answer questions.
+* As a provider, I want to answer questions regarding mental health professionally.
+
+## Provide & Update available time slots - Provider
+
+A provider account is able to manage its availability, such as providing time for patients to book, making changes to the available time, and also browsing already booked time slots.
+
+* As a provider, I want to put in my available time slots for patients to book.
+* As a provider, I want to be able to change my available time slots from time to time.
+* As a provider, I want to browse my current booked appointment.
+
+## User Authentication - Administrator
+
+As part of their profile, providers have the option to verify their qualification by providing supporting documentation, which is then reviewed by the administrator.
+
+* As an administrator, I want to verify the provider's qualification by reviewing the documents they provide.
+
+## User Management - Administrator
+
+Administrators should be able to help users find if their account exists by checking their email address and reset their password. For some users who had unacceptable actions on this website, their account should be frozen. 
+
+* As an admin, I should be able to check if a user's account exists. 
+* As an admin, I should be able to help users to reset passwords. 
+
+
+## Moderate posts - Administrator
+
+* As an admin, I should be able to pin posts or comments in Forums.
+* As an admin, if someone is posting or commenting spam/ unhelpful messages, I can delete the message or post.
+* As an admin, I should be able to decide whether users have the ability to post/ comment on Forums.
