@@ -57,7 +57,7 @@ Administrators should be able to help users find if their account exists by chec
 
 ## Moderate posts - Administrator
 
-Administrators should be able to in Forums in order to build a better community. 
+Administrators should be able to manage posts and comments in Forums in order to build a better community. 
 
 * As an administrator, I should be able to pin posts or comments in Forums.
 * As an administrator, if someone is posting or commenting spam/ unhelpful messages, I can delete the message or post.
