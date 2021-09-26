@@ -19,12 +19,12 @@ As a provider, I want to reset my account via email if I forget the password.
 As a provider, I want to have a profile page, including edit description, show qualifications and contact information.
 As a provider, I want to put in my availability and check all the booked time.
  
-## Search and Browse Providers' available time - User
+## Search and Browse Providers' available time - Patient
 Users can search Provider’s available time and specialties by using filters. They can find with accessible facilities. Users can browse detailed restaurant information. It displays some basic information including restaurant name, location, business hour, phone number, and so on. It also provides other users’ feedback.
 As a user, I want to be able to search for available time .
 As a user, I want to browse restaurant profiles.
 
-## Rate and Review after dining - User
+## Rate and Review after dining - Patients
 Users can evaluate the restaurants. They can review and rate the service, especially check the checkbox of accessible facilities.
 As a user, I want to evaluate restaurants by reviewing and rating various subjective aspects of the dining experience.
 As a user, I want to assess restaurants' accessibility by reviewing and rating the accessibility checklist.
