@@ -51,12 +51,14 @@ As part of their profile, providers have the option to verify their qualificatio
 
 Administrators should be able to help users find if their account exists by checking their email address and reset their password. For some users who had unacceptable actions on this website, their account should be frozen. 
 
-* As an admin, I should be able to check if a user's account exists. 
-* As an admin, I should be able to help users to reset passwords. 
+* As an administrator, I should be able to check if a user's account exists. 
+* As an administrator, I should be able to help users to reset passwords. 
 
 
 ## Moderate posts - Administrator
 
-* As an admin, I should be able to pin posts or comments in Forums.
-* As an admin, if someone is posting or commenting spam/ unhelpful messages, I can delete the message or post.
-* As an admin, I should be able to decide whether users have the ability to post/ comment on Forums.
+Administrators should be able to in Forums in order to build a better community. 
+
+* As an administrator, I should be able to pin posts or comments in Forums.
+* As an administrator, if someone is posting or commenting spam/ unhelpful messages, I can delete the message or post.
+* As an administrator, I should be able to decide whether users have the ability to post/ comment on Forums.
