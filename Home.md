@@ -4,10 +4,13 @@
 # User Personas
 
 ## Provider
+In our website, providers are people who provides mental health services with certain qualifications. They should be able to create/cancel/update available time slots for patients to make appointments. They can also answer patients' questions or comment patients' post in Forums. 
 
 ## Patient
+Patient are our mainly served people in this web application. They should be able to search providers and make appointments. In Forums, they can post their questions or comment other patients' post. 
 
 ## Administrator
+Administrator is to give both providers and users the better experience while they use this web application. Administrators should be able to manage provider and patient's account, verify provider's qualifications, and block the user whoever post inappropriate information on the website. 
 
 # Epics
 
