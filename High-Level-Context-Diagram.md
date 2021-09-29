@@ -1,5 +1,5 @@
 # High-Level Context Diagram
-![](https://github.com/MengZhou11/Python-Django-VMentalHealth/blob/main/epics.png).
+![](https://github.com/gcivil-nyu-org/Team_Team1_CS-GY-6063-Fall2021/blob/cf0ead3364bef0f9d42db3ed4f60cbb70137040f/image/High-level_Context_diag.png).
 
 # User Personas
 
