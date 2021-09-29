@@ -16,11 +16,11 @@ Administrator is to give both providers and users the better experience while th
 
 ## Account Registration & Management - Patient & Provider
 Patients and providers can register on our website by providing a username and password. They can reset their accounts if they forget the password. They can log in to our website with the accounts they created. They can also edit their profile to specify their needs and specialty.
-* As a user, I want to be able to create an account by providing an email, username and password.
-* As a user, I want to be able to log into my account using my username and password.
-* As a user, I want to be able to reset my account via email if I forget my password or username.
-* As a user, I want to be able to create, edit, and update my account profile.
-* As a user, I want to view my appointments.
+* As a patient, I want to be able to create an account by providing an email, username and password.
+* As a patient, I want to be able to log into my account using my username and password.
+* As a patient, I want to be able to reset my account via email if I forget my password or username.
+* As a patient, I want to be able to create, edit, and update my account profile.
+* As a patient, I want to view my appointments.
 
 The providers are also able to register by providing a username and password.
 * As a provider, I want to sign up for a provider account by providing a business email, name and password.
