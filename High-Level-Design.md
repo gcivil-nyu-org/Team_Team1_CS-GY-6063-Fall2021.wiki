@@ -3,6 +3,7 @@
 ### Login
 ![Login Page Overview](https://github.com/gcivil-nyu-org/Team_Team1_CS-GY-6063-Fall2021/blob/develop/image/high_level_design_diagram_login.jpg)
 ### Profile
+![Profile Overview](https://github.com/gcivil-nyu-org/Team_Team1_CS-GY-6063-Fall2021/blob/0888f151eb4e9c8ff844113fed77e97ba1c6d2a1/image/Profile.jpg)
 ### Search for availability
 ![Search Overview](https://github.com/gcivil-nyu-org/Team_Team1_CS-GY-6063-Fall2021/blob/9e3c6d2551d884e7acffcbb4b481a2c62f13f515/image/Search.jpg)
 ### Make an appointment
