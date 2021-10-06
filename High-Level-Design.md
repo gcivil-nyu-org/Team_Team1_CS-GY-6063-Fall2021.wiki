@@ -7,6 +7,6 @@
 ### Search for availability
 ![Search Overview](https://github.com/gcivil-nyu-org/Team_Team1_CS-GY-6063-Fall2021/blob/9e3c6d2551d884e7acffcbb4b481a2c62f13f515/image/Search.jpg)
 ### Make an appointment
-![Making Appointments Overview](https://github.com/gcivil-nyu-org/Team_Team1_CS-GY-6063-Fall2021/blob/9e3c6d2551d884e7acffcbb4b481a2c62f13f515/image/high level design-make appointments-patient.png)
-![Adding Appointments Overview](https://github.com/gcivil-nyu-org/Team_Team1_CS-GY-6063-Fall2021/blob/9e3c6d2551d884e7acffcbb4b481a2c62f13f515/image/high level design-make appointments-provider.png)
+![Making Appointments Overview](https://github.com/gcivil-nyu-org/Team_Team1_CS-GY-6063-Fall2021/blob/develop/image/high-level-design-make-appointments-patient.png)
+![Adding Appointments Overview](https://github.com/gcivil-nyu-org/Team_Team1_CS-GY-6063-Fall2021/blob/develop/image/high-level-design-make-appointments-provider.png)
 ### Forum Community
