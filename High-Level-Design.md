@@ -1,4 +1,5 @@
-###  Registration and Authentication
+###  Registration
+![Registration Overview](https://github.com/gcivil-nyu-org/Team_Team1_CS-GY-6063-Fall2021/blob/develop/image/high-leve-diagram-registration.jpg)
 ### Login
 ![Login Page Overview](https://github.com/gcivil-nyu-org/Team_Team1_CS-GY-6063-Fall2021/blob/develop/image/high-leve-diagram-login.jpg)
 ### Profile
