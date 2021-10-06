@@ -10,4 +10,4 @@
 ![Making Appointments Overview](https://github.com/gcivil-nyu-org/Team_Team1_CS-GY-6063-Fall2021/blob/develop/image/high-level-design-make-appointments-patient.png)
 ![Adding Appointments Overview](https://github.com/gcivil-nyu-org/Team_Team1_CS-GY-6063-Fall2021/blob/develop/image/high-leveldesign-make-appointments-provider.png)
 ### Forum Community
-![Forum page Overview] (https://github.com/gcivil-nyu-org/Team_Team1_CS-GY-6063-Fall2021/blob/develop/image/high_level_design_diagram_forum.jpg)
+![Forum page Overview](https://github.com/gcivil-nyu-org/Team_Team1_CS-GY-6063-Fall2021/blob/develop/image/high_level_design_diagram_forum.jpg)
